@@ -1,0 +1,34 @@
+FLASH LONGEVITY — LANDING PAGE
+================================
+
+WHAT'S IN THIS FOLDER
+- preview.html   → double-click this to SEE the page right now (no setup needed)
+- src/           → the actual React app code
+- everything else → project + deploy config
+
+TO JUST LOOK AT IT
+  Double-click preview.html. It opens in your browser. That's the whole page.
+
+TO RUN / EDIT IT (needs Node.js installed from nodejs.org)
+  Open a terminal in this folder, then:
+    npm install
+    npm run dev
+  It prints a local address (like http://localhost:5173) — open that in your browser.
+
+TO PUT IT ON GITHUB
+  This folder already has git history and your remote set. In a terminal here:
+    git push -u origin main
+  (It will ask for your GitHub username + a personal access token as the password.)
+
+  OR, easiest with no terminal: go to your repo on github.com,
+  click "Add file" → "Upload files", and drag this folder's contents in.
+
+TO DEPLOY (make it live on the web)
+  Push to GitHub first, then import the repo at vercel.com or netlify.com.
+  The deploy settings are already included (vercel.json / netlify.toml).
+
+STILL TO DO BEFORE LAUNCH
+  - Add testimonial videos: drop vertical 9:16 .mp4 files into public/videos/
+    and set them in src/components/VideoWall.jsx (instructions in README.md)
+  - The biomarker numbers are placeholders — replace with real values
+  - Have someone check the biological-age wording for Canadian health-claim rules
